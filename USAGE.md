@@ -9,7 +9,7 @@ UI library for Roblox executors / Potassium.
 
 ```lua
 local Fluent = loadstring(game:HttpGet(
-  "https://github.com/YOUR_USER/Fluent/releases/latest/download/main.lua"
+  "https://github.com/bobloscript/Fluent/releases/latest/download/main.lua"
 ))()
 ```
 
